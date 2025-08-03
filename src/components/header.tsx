@@ -2,10 +2,11 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { Menu, Leaf } from "lucide-react";
+import { Menu } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import Image from "next/image";
 
 const navLinks = [
   { href: "#about", label: "About" },
@@ -21,10 +22,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between">
         <Link href="#" className="flex items-center gap-2" prefetch={false}>
-          <Leaf className="h-6 w-6 text-primary" />
-          <span className="font-headline text-xl font-bold text-foreground">
-            Vitality Hub
-          </span>
+          <Image src="https://placehold.co/120x40.png" alt="Vitality Hub Logo" width={120} height={40} data-ai-hint="logo" />
         </Link>
         <nav className="hidden md:flex md:items-center md:gap-6 text-sm font-medium">
           {navLinks.map((link) => (
@@ -55,10 +53,7 @@ export function Header() {
               prefetch={false}
               onClick={() => setIsOpen(false)}
             >
-              <Leaf className="h-6 w-6 text-primary" />
-              <span className="font-headline text-lg font-bold">
-                Vitality Hub
-              </span>
+               <Image src="https://placehold.co/120x40.png" alt="Vitality Hub Logo" width={120} height={40} data-ai-hint="logo" />
             </Link>
             <div className="mt-6 grid gap-4">
               {navLinks.map((link) => (

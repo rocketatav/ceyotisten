@@ -19,7 +19,7 @@ export function Hero() {
             Rediscover Your Vitality. <br />
             Eat Well, Live Fully.
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground">
+          <p className="text-lg md:text-xl text-foreground/80">
             Personalized nutrition coaching to help you achieve your health goals, balance your body, and find lasting wellness.
           </p>
           <div>

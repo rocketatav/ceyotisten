@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Leaf, Twitter, Instagram, Facebook } from "lucide-react";
+import { Twitter, Instagram, Facebook } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -7,10 +8,7 @@ export function Footer() {
       <div className="container mx-auto px-6 py-8">
         <div className="flex flex-col items-center justify-between sm:flex-row">
           <Link href="#" className="flex items-center gap-2" prefetch={false}>
-            <Leaf className="h-6 w-6 text-primary" />
-            <span className="font-headline text-xl font-bold text-foreground">
-              Vitality Hub
-            </span>
+            <Image src="https://placehold.co/120x40.png" alt="Vitality Hub Logo" width={120} height={40} data-ai-hint="logo" />
           </Link>
           <p className="mt-4 text-sm text-muted-foreground sm:mt-0">
             © {new Date().getFullYear()} Vitality Hub. All rights reserved.
