@@ -9,17 +9,17 @@ export function Hero() {
         src="https://placehold.co/1920x1080.png"
         alt="A vibrant display of healthy food"
         fill
-        className="object-cover object-center -z-10 brightness-[0.8]"
+        className="object-cover object-center -z-10 brightness-[0.9]"
         priority
         data-ai-hint="vibrant healthy food"
       />
-      <div className="container px-4 md:px-6">
+      <div className="container px-6 md:px-10">
         <div className="mx-auto max-w-3xl space-y-6">
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline leading-tight text-foreground">
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl font-headline leading-tight text-primary-foreground">
             Rediscover Your Vitality. <br />
             Eat Well, Live Fully.
           </h1>
-          <p className="text-lg md:text-xl text-foreground/80">
+          <p className="text-lg md:text-xl text-primary-foreground/80">
             Personalized nutrition coaching to help you achieve your health goals, balance your body, and find lasting wellness.
           </p>
           <div>

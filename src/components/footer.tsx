@@ -5,7 +5,7 @@ import Image from "next/image";
 export function Footer() {
   return (
     <footer className="bg-white border-t">
-      <div className="container mx-auto px-6 py-8">
+      <div className="container mx-auto px-6 py-8 md:px-10">
         <div className="flex flex-col items-center justify-between sm:flex-row">
           <Link href="#" className="flex items-center gap-2" prefetch={false}>
             <Image src="https://placehold.co/120x40.png" alt="Vitality Hub Logo" width={120} height={40} data-ai-hint="logo" />

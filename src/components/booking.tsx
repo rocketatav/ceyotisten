@@ -77,7 +77,7 @@ export function Booking() {
 
   return (
     <section id="booking" className="w-full py-12 md:py-24 lg:py-32 bg-white">
-      <div className="container px-4 md:px-6">
+      <div className="container px-6 md:px-10">
         <Card className="max-w-4xl mx-auto shadow-lg">
           <CardHeader className="text-center">
             <CardTitle className="text-3xl font-bold tracking-tighter sm:text-5xl">Book Your Consultation</CardTitle>

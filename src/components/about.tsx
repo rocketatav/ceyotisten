@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/card";
 export function About() {
   return (
     <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-white">
-      <div className="container px-4 md:px-6">
+      <div className="container px-6 md:px-10">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16 items-center">
           <div className="flex justify-center">
              <Image
